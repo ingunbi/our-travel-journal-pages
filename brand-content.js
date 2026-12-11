@@ -287,11 +287,11 @@ window.INYEON = {
       "end": "2024-08-26",
       "year": "2024",
       "photo": {
-        "src": "assets/reviewed/nhatrang-dinner-together.webp",
-        "alt": "초록색 식탁보 앞에서 붉은 유니폼의 인권과 파란 유니폼의 연주가 함께 찍은 사진",
-        "objectPosition": "50% 0%",
-        "width": 1400,
-        "height": 1050
+        "src": "assets/reviewed/nhatrang-cathedral-together.webp",
+        "alt": "나트랑 성당의 석조 아치 앞에서 함께 찍은 인권과 연주",
+        "objectPosition": "50% 50%",
+        "width": 1050,
+        "height": 1400
       },
       "themes": [
         "stay"
@@ -329,9 +329,9 @@ window.INYEON = {
       "end": "2023-11-12",
       "year": "2023",
       "photo": {
-        "src": "assets/reviewed/hongkong-shari-shari-together.webp",
-        "alt": "흰 옷을 입고 SHARI SHARI 식탁에 나란히 앉은 인권과 연주",
-        "objectPosition": "50% 30%",
+        "src": "assets/reviewed/hongkong-soho-mural-together.webp",
+        "alt": "홍콩 소호의 알록달록한 건물 벽화 앞에서 함께 찍은 인권과 연주",
+        "objectPosition": "50% 57%",
         "width": 1050,
         "height": 1400
       },
