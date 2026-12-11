@@ -1,0 +1,15 @@
+/* Official font files are distributed with the adjacent SIL OFL license texts. */
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("./pretendard/PretendardVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 45 930;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("./dm-sans/DMSans-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
