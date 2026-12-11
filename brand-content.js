@@ -160,9 +160,9 @@ window.INYEON = {
       "end": "2026-02-15",
       "year": "2026",
       "photo": {
-        "src": "assets/reviewed/osaka-yumura-open-eyes.jpg",
-        "alt": "눈 쌓인 계단과 등불이 있는 유무라 온천 골목에서 눈을 뜨고 선 연주",
-        "objectPosition": "50% 50%",
+        "src": "assets/reviewed/kansai-sasayama-together.webp",
+        "alt": "사사야마 성터에서 산 능선을 뒤로 두고 유카타 차림으로 함께 찍은 인권과 연주",
+        "objectPosition": "50% 28%",
         "width": 1050,
         "height": 1400
       },
@@ -266,11 +266,11 @@ window.INYEON = {
       "end": "2025-11-23",
       "year": "2025",
       "photo": {
-        "src": "assets/reviewed/europe-november-casa-batllo-yeonju.webp",
-        "alt": "색 타일과 가면 모양 발코니가 있는 카사 바트요 앞에 선 연주",
-        "objectPosition": "50% 45%",
-        "width": 1200,
-        "height": 1600
+        "src": "assets/reviewed/europe-november-budapest-together.webp",
+        "alt": "부다페스트 국회의사당 야경을 배경으로 함께 찍은 인권과 연주",
+        "objectPosition": "50% 50%",
+        "width": 1050,
+        "height": 1400
       },
       "themes": [
         "look"
@@ -287,11 +287,11 @@ window.INYEON = {
       "end": "2024-08-26",
       "year": "2024",
       "photo": {
-        "src": "assets/reviewed/nhatrang-yeonju-blue-shirt.webp",
-        "alt": "푸른 축구 유니폼을 입고 손을 들어 사진을 찍은 연주",
+        "src": "assets/reviewed/nhatrang-dinner-together.webp",
+        "alt": "초록색 식탁보 앞에서 붉은 유니폼의 인권과 파란 유니폼의 연주가 함께 찍은 사진",
         "objectPosition": "50% 0%",
-        "width": 1600,
-        "height": 1200
+        "width": 1400,
+        "height": 1050
       },
       "themes": [
         "stay"
@@ -329,11 +329,11 @@ window.INYEON = {
       "end": "2023-11-12",
       "year": "2023",
       "photo": {
-        "src": "assets/reviewed/hongkong-yeonju-stairs.webp",
-        "alt": "돌계단과 검은 난간, 가게들 사이에서 남긴 인물 사진",
-        "objectPosition": "50% 35%",
-        "width": 1200,
-        "height": 1600
+        "src": "assets/reviewed/hongkong-shari-shari-together.webp",
+        "alt": "흰 옷을 입고 SHARI SHARI 식탁에 나란히 앉은 인권과 연주",
+        "objectPosition": "50% 30%",
+        "width": 1050,
+        "height": 1400
       },
       "themes": [
         "look"
@@ -369,11 +369,11 @@ window.INYEON = {
       "end": "2026-12-10",
       "year": "2026",
       "photo": {
-        "src": "assets/reviewed/osaka-december-2026-kobe-beef-together.webp",
-        "alt": "고베에서 소고기 나무판을 앞에 두고 함께 앉은 인권과 연주",
-        "objectPosition": "50% 25%",
-        "width": 1280,
-        "height": 960
+        "src": "assets/reviewed/osaka-december-2026-arima-together.webp",
+        "alt": "아리마온천 마을의 기와지붕을 뒤로 두고 함께 찍은 인권과 연주",
+        "objectPosition": "50% 73%",
+        "width": 1308,
+        "height": 1744
       },
       "themes": [
         "look"
