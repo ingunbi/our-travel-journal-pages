@@ -355,6 +355,27 @@ window.INYEON = {
         "height": 733
       },
       "themes": []
+    },
+    {
+      "id": "osaka-december-2026",
+      "title": "12월의 오사카",
+      "line": "도톤보리의 밤에서 나라의 노을, 아리마의 온천 골목과 고베항까지.",
+      "state": "recorded",
+      "url": "https://ingunbi.github.io/2026-12-03-osaka-pages/",
+      "country": "일본",
+      "start": "2026-12-03",
+      "end": "2026-12-10",
+      "year": "2026",
+      "photo": {
+        "src": "assets/reviewed/osaka-december-2026-kobe-boat.webp",
+        "alt": "하버랜드 앞을 지나는 붉은 배와 뒤편 모자이크 대관람차",
+        "objectPosition": "50% 50%",
+        "width": 1280,
+        "height": 721
+      },
+      "themes": [
+        "look"
+      ]
     }
   ],
   "about": {
