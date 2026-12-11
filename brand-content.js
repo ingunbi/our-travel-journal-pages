@@ -138,9 +138,9 @@ window.INYEON = {
       "end": "2026-01-23",
       "year": "2026",
       "photo": {
-        "src": "assets/reviewed/bali-lounge-together.webp",
-        "alt": "발리 라운지 소파에 나란히 앉아 카메라를 보는 인권과 연주",
-        "objectPosition": "50% 80%",
+        "src": "assets/reviewed/bali-seminyak-beach-together.webp",
+        "alt": "스미냑 해변의 모래사장과 흰 파도를 배경으로 함께 찍은 인권과 연주",
+        "objectPosition": "50% 58%",
         "width": 1050,
         "height": 1400
       },
@@ -181,11 +181,11 @@ window.INYEON = {
       "end": "2026-07-25",
       "year": "2026",
       "photo": {
-        "src": "assets/kyushu-2.webp",
-        "alt": "바다가 보이는 카페 창가에서 함께 웃는 인권과 연주",
-        "objectPosition": "50% 53%",
-        "width": 900,
-        "height": 1200
+        "src": "assets/reviewed/kyushu-aso-kabuto-together.webp",
+        "alt": "아소 카부토이와 전망소에서 초록 분지와 산 능선을 배경으로 함께 찍은 인권과 연주",
+        "objectPosition": "50% 37%",
+        "width": 1050,
+        "height": 1400
       },
       "themes": [
         "stay"
