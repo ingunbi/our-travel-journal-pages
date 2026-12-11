@@ -245,9 +245,9 @@ window.INYEON = {
       "end": "2025-08-20",
       "year": "2025",
       "photo": {
-        "src": "assets/reviewed/bangkok-together.webp",
-        "alt": "초록 마당이 보이는 지붕 아래 나란히 앉아 셀피를 찍은 인권과 연주",
-        "objectPosition": "50% 40%",
+        "src": "assets/reviewed/bangkok-elephant-field-together.webp",
+        "alt": "방콕 여행 중 야외 마당에서 코끼리 양옆에 선 인권과 연주",
+        "objectPosition": "50% 33%",
         "width": 900,
         "height": 1200
       },
@@ -308,11 +308,11 @@ window.INYEON = {
       "end": "2023-08-15",
       "year": "2023",
       "photo": {
-        "src": "assets/reviewed/guam-together.webp",
-        "alt": "노란 지붕 아래에서 함께 사진을 남긴 두 사람",
+        "src": "assets/reviewed/guam-tumon-beach-together.webp",
+        "alt": "투몬 해변의 청록빛 바다와 모래사장을 배경으로 함께 찍은 인권과 연주",
         "objectPosition": "50% 35%",
-        "width": 1200,
-        "height": 1600
+        "width": 1050,
+        "height": 1400
       },
       "themes": [
         "stay"
