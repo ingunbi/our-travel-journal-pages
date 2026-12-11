@@ -108,6 +108,14 @@ window.INYEON = {
         "mobileObjectPosition": "60% 50%",
         "width": 900,
         "height": 675
+      },
+      {
+        "src": "assets/reviewed/osaka-december-2026-kobe-boat.webp",
+        "alt": "고베 하버랜드 앞을 지나는 붉은 배와 뒤편 모자이크 대관람차",
+        "objectPosition": "50% 50%",
+        "mobileObjectPosition": "50% 50%",
+        "width": 1280,
+        "height": 721
       }
     ]
   },
@@ -130,11 +138,11 @@ window.INYEON = {
       "end": "2026-01-23",
       "year": "2026",
       "photo": {
-        "src": "assets/bali-cover.webp",
-        "alt": "누사두아 해변의 짚 파라솔 그늘 아래에서 바라본 모래사장과 푸른 바다",
-        "objectPosition": "50% 55%",
-        "width": 1100,
-        "height": 618
+        "src": "assets/reviewed/bali-lounge-together.webp",
+        "alt": "발리 라운지 소파에 나란히 앉아 카메라를 보는 인권과 연주",
+        "objectPosition": "50% 80%",
+        "width": 1050,
+        "height": 1400
       },
       "themes": [
         "stay",
@@ -173,11 +181,11 @@ window.INYEON = {
       "end": "2026-07-25",
       "year": "2026",
       "photo": {
-        "src": "assets/reviewed/kyushu-takenoyu-steam.jpg",
-        "alt": "오구니 타케노유 온천마을의 집과 골목 사이로 흰 수증기가 올라오는 풍경",
-        "objectPosition": "50% 70%",
-        "width": 1050,
-        "height": 1400
+        "src": "assets/kyushu-2.webp",
+        "alt": "바다가 보이는 카페 창가에서 함께 웃는 인권과 연주",
+        "objectPosition": "50% 53%",
+        "width": 900,
+        "height": 1200
       },
       "themes": [
         "stay"
@@ -194,11 +202,11 @@ window.INYEON = {
       "end": "2026-09-03",
       "year": "2026",
       "photo": {
-        "src": "assets/iberia-cover.webp",
-        "alt": "도우루 밸리의 산비탈을 따라 층층이 이어지는 초록 포도밭과 먼 산 능선",
-        "objectPosition": "50% 52%",
-        "width": 1100,
-        "height": 620
+        "src": "assets/sintra-together.jpg",
+        "alt": "신트라 구시가지와 무어성 언덕을 배경으로 함께 웃는 인권과 연주",
+        "objectPosition": "50% 70%",
+        "width": 1200,
+        "height": 1600
       },
       "themes": [
         "look",
@@ -216,12 +224,11 @@ window.INYEON = {
       "end": "2025-06-17",
       "year": "2025",
       "photo": {
-        "src": "assets/daily/europe-june-2025/2025-06-12-01.jpg",
-        "alt": "노을이 내려앉은 파리의 정원과 멀리 보이는 에펠탑",
-        "caption": "해 질 무렵의 에펠탑",
+        "src": "assets/reviewed/europe-june-grand-place-together.webp",
+        "alt": "브뤼셀 그랑플라스의 탑과 광장을 배경으로 나란히 선 두 사람",
+        "objectPosition": "50% 65%",
         "width": 900,
-        "height": 1200,
-        "objectPosition": "50% 50%"
+        "height": 1200
       },
       "themes": [
         "look"
@@ -238,12 +245,11 @@ window.INYEON = {
       "end": "2025-08-20",
       "year": "2025",
       "photo": {
-        "src": "assets/daily/bangkok-2025/2025-08-16-01.jpg",
-        "alt": "붉은 벽돌담과 나무 아래로 줄지어 앉은 회색 불상들",
-        "caption": "나무 그늘 아래, 불상들의 줄",
+        "src": "assets/reviewed/bangkok-together.webp",
+        "alt": "초록 마당이 보이는 지붕 아래 나란히 앉아 셀피를 찍은 인권과 연주",
+        "objectPosition": "50% 40%",
         "width": 900,
-        "height": 1200,
-        "objectPosition": "50% 50%"
+        "height": 1200
       },
       "themes": [
         "like"
@@ -260,12 +266,11 @@ window.INYEON = {
       "end": "2025-11-23",
       "year": "2025",
       "photo": {
-        "src": "assets/daily/europe-november-2025/2025-11-19-02.jpg",
-        "alt": "몬세라트의 낮은 건물 뒤로 둥근 바위 기둥들이 높이 솟은 풍경",
-        "caption": "건물 너머, 몬세라트의 바위산",
+        "src": "assets/reviewed/europe-november-casa-batllo-yeonju.webp",
+        "alt": "색 타일과 가면 모양 발코니가 있는 카사 바트요 앞에 선 연주",
+        "objectPosition": "50% 45%",
         "width": 1200,
-        "height": 816,
-        "objectPosition": "50% 50%"
+        "height": 1600
       },
       "themes": [
         "look"
@@ -282,12 +287,11 @@ window.INYEON = {
       "end": "2024-08-26",
       "year": "2024",
       "photo": {
-        "src": "assets/daily/nhatrang-2024/2024-08-22-01.jpg",
-        "alt": "발자국과 잔물결 무늬가 이어지는 모래언덕 뒤로 낮은 건물과 산이 보이는 풍경",
-        "caption": "능선을 따라 남은 발자국",
-        "width": 1200,
-        "height": 675,
-        "objectPosition": "50% 50%"
+        "src": "assets/reviewed/nhatrang-yeonju-blue-shirt.webp",
+        "alt": "푸른 축구 유니폼을 입고 손을 들어 사진을 찍은 연주",
+        "objectPosition": "50% 0%",
+        "width": 1600,
+        "height": 1200
       },
       "themes": [
         "stay"
@@ -304,12 +308,11 @@ window.INYEON = {
       "end": "2023-08-15",
       "year": "2023",
       "photo": {
-        "src": "assets/daily/guam-2023/2023-08-15-01.jpg",
-        "alt": "투몬의 밝은 모래사장과 옅은 물빛, 바다의 짙은 무늬를 높은 곳에서 내려다본 풍경",
-        "caption": "다시 내려다본 투몬",
-        "width": 900,
-        "height": 1200,
-        "objectPosition": "50% 50%"
+        "src": "assets/reviewed/guam-together.webp",
+        "alt": "노란 지붕 아래에서 함께 사진을 남긴 두 사람",
+        "objectPosition": "50% 35%",
+        "width": 1200,
+        "height": 1600
       },
       "themes": [
         "stay"
@@ -326,12 +329,11 @@ window.INYEON = {
       "end": "2023-11-12",
       "year": "2023",
       "photo": {
-        "src": "assets/daily/hongkong-macao-2023/2023-11-08-03.jpg",
-        "alt": "홍콩의 밤 항구와 수변을 따라 불 켜진 건물들",
-        "caption": "첫날, 항구의 불빛",
-        "width": 900,
-        "height": 1200,
-        "objectPosition": "50% 50%"
+        "src": "assets/reviewed/hongkong-yeonju-stairs.webp",
+        "alt": "돌계단과 검은 난간, 가게들 사이에서 남긴 인물 사진",
+        "objectPosition": "50% 35%",
+        "width": 1200,
+        "height": 1600
       },
       "themes": [
         "look"
@@ -367,11 +369,11 @@ window.INYEON = {
       "end": "2026-12-10",
       "year": "2026",
       "photo": {
-        "src": "assets/reviewed/osaka-december-2026-kobe-boat.webp",
-        "alt": "하버랜드 앞을 지나는 붉은 배와 뒤편 모자이크 대관람차",
-        "objectPosition": "50% 50%",
+        "src": "assets/reviewed/osaka-december-2026-kobe-beef-together.webp",
+        "alt": "고베에서 소고기 나무판을 앞에 두고 함께 앉은 인권과 연주",
+        "objectPosition": "50% 25%",
         "width": 1280,
-        "height": 721
+        "height": 960
       },
       "themes": [
         "look"
